@@ -1,0 +1,40 @@
+{
+  "execution_date": "2025-12-08T18:11:43.961955",
+  "version": "_v1.0",
+  "execution_parameters": {
+    "max_samples": 50000,
+    "train_test_split": "70/30 stratified",
+    "imbalance_handling": "Class weights (no resampling)",
+    "cross_validation": "Stratified K-Fold (3 folds)",
+    "correlation_handling": "Removal >70%",
+    "encoding": "UTF-8"
+  },
+  "data_characteristics": {
+    "total_samples": 50000,
+    "initial_features": 31,
+    "final_features": 7,
+    "class_distribution": {
+      "0": 48530,
+      "1": 1470
+    },
+    "normal_anomaly_ratio": "33.0:1",
+    "anomaly_percentage": "2.9%"
+  },
+  "model_results": {
+    "best_model": "Random Forest",
+    "best_f1_score": 0.8724489795918368,
+    "logistic_regression_f1": 0.6856368563685636,
+    "random_forest_f1": 0.8724489795918368,
+    "logistic_regression_auc_pr": 0.5177286858579393,
+    "random_forest_auc_pr": 0.7908762046682422
+  },
+  "important_features": {
+    "top_5_permutation": [],
+    "top_5_coefficients": []
+  },
+  "global_evaluation": {
+    "performance": "Satisfactory",
+    "main_challenge": "Extreme class imbalance",
+    "main_recommendation": "Implement imbalanced data techniques (SMOTE, XGBoost)"
+  }
+}

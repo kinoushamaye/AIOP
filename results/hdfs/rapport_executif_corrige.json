@@ -1,0 +1,40 @@
+{
+  "date_execution": "2025-12-07T23:09:01.260091",
+  "version": "corrig\u00e9e_v1.0",
+  "parametres_execution": {
+    "max_samples": 50000,
+    "train_test_split": "70/30 stratifi\u00e9",
+    "gestion_desequilibre": "Class weights (pas de r\u00e9\u00e9chantillonnage)",
+    "validation_croisee": "Stratified K-Fold (3 folds)",
+    "gestion_correlations": "Suppression >70%",
+    "encodage": "UTF-8"
+  },
+  "caracteristiques_donnees": {
+    "echantillons_totaux": 50000,
+    "features_initiales": 31,
+    "features_finales": 7,
+    "distribution_classes": {
+      "0": 48530,
+      "1": 1470
+    },
+    "ratio_normal_anomalie": "33.0:1",
+    "pourcentage_anomalies": "2.9%"
+  },
+  "resultats_modeles": {
+    "meilleur_modele": "Random Forest",
+    "score_f1_meilleur": 0.8724489795918368,
+    "regression_logistique_f1": 0.6856368563685636,
+    "random_forest_f1": 0.8724489795918368,
+    "regression_logistique_auc_pr": 0.5177286858579393,
+    "random_forest_auc_pr": 0.7908762046682422
+  },
+  "features_importantes": {
+    "top_5_permutation": [],
+    "top_5_coefficients": []
+  },
+  "evaluation_globale": {
+    "performance": "Satisfaisante",
+    "principal_defi": "D\u00e9s\u00e9quilibre extr\u00eame des classes",
+    "recommendation_principale": "Impl\u00e9menter des techniques pour donn\u00e9es d\u00e9s\u00e9quilibr\u00e9es (SMOTE, XGBoost)"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "analysis_date": "2025-12-08T00:21:24.007734",
+  "data_characteristics": {
+    "total_samples": 50000,
+    "features": 7,
+    "label_distribution": {
+      "0": 48530,
+      "1": 1470
+    },
+    "normal_anomaly_ratio": "33.0:1",
+    "anomaly_percentage": "2.9%"
+  },
+  "model_performance": {
+    "best_model": "Random Forest",
+    "best_f1_score": 0.8724489795918368,
+    "logistic_regression": {
+      "accuracy": 0.9845333333333334,
+      "precision": 0.8518518518518519,
+      "recall": 0.5736961451247166,
+      "f1": 0.6856368563685636,
+      "auc_roc": 0.716838311669197,
+      "auc_pr": 0.5177286858579393
+    },
+    "random_forest": {
+      "accuracy": 0.9933333333333333,
+      "precision": 0.9970845481049563,
+      "recall": 0.7755102040816326,
+      "f1": 0.8724489795918368,
+      "auc_roc": 0.9300251272521739,
+      "auc_pr": 0.7908762046682422
+    }
+  },
+  "important_features_analysis": {
+    "top_permutation_importance": [
+      {
+        "feature": "Type",
+        "importance_mean": 0.3207446808510639
+      },
+      {
+        "feature": "E21",
+        "importance_mean": 0.1606060606060607
+      },
+      {
+        "feature": "E6",
+        "importance_mean": 0.13759689922480625
+      },
+      {
+        "feature": "E26",
+        "importance_mean": 0.0988385598141696
+      },
+      {
+        "feature": "E2",
+        "importance_mean": 0.0
+      },
+      {
+        "feature": "E3",
+        "importance_mean": 0.0
+      },
+      {
+        "feature": "E4",
+        "importance_mean": 0.0
+      }
+    ],
+    "top_logistic_coefficients": [
+      {
+        "feature": "E6",
+        "coefficient": 0.9333760759362261
+      },
+      {
+        "feature": "E26",
+        "coefficient": -0.537942101908501
+      },
+      {
+        "feature": "E21",
+        "coefficient": 0.3597781887391703
+      },
+      {
+        "feature": "Type",
+        "coefficient": 0.22729503565448533
+      },
+      {
+        "feature": "E3",
+        "coefficient": 0.2000218349642965
+      },
+      {
+        "feature": "E4",
+        "coefficient": -0.06760131301870514
+      },
+      {
+        "feature": "E2",
+        "coefficient": 0.036694564882820614
+      }
+    ]
+  },
+  "imbalance_analysis": {
+    "ratio": 33.0,
+    "naive_classifier_performance": {
+      "accuracy": 0.9705882352941176,
+      "anomaly_recall": 0.0,
+      "anomaly_f1": 0.0
+    },
+    "improvement_achieved": true
+  },
+  "conclusions": [
+    "✓ ACCEPTABLE PERFORMANCE (F1-Score = 0.872)",
+    "The model reasonably detects anomalies considering the imbalance."
+  ]
+}

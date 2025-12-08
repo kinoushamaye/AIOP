@@ -1,0 +1,51 @@
+{
+  "logistic_regression": {
+    "precision": 0.890625,
+    "recall": 0.4672131147540984,
+    "f1": 0.6129032258064516,
+    "auc": 0.5864754098360655,
+    "accuracy": 0.5102040816326531,
+    "auc_pr": 0.8899108495934844
+  },
+  "random_forest": {
+    "precision": 0.8625592417061612,
+    "recall": 0.7459016393442623,
+    "f1": 0.8,
+    "auc": 0.6539344262295083,
+    "accuracy": 0.6904761904761905,
+    "auc_pr": 0.9076201669364177
+  },
+  "dataset_info": {
+    "total_samples": 978,
+    "train_samples": 684,
+    "test_samples": 294,
+    "features_used": [
+      "total_logs",
+      "duration_seconds",
+      "logs_per_second",
+      "error_count",
+      "warning_count",
+      "machine_down_pattern_count",
+      "network_disconnect_pattern_count",
+      "disk_full_pattern_count",
+      "error_ratio",
+      "warning_ratio",
+      "unique_templates",
+      "template_diversity",
+      "info_count",
+      "warn_count",
+      "error_log_count",
+      "fatal_count"
+    ],
+    "anomaly_distribution": {
+      "train_normal": 117,
+      "train_anomaly": 567,
+      "test_normal": 50,
+      "test_anomaly": 244
+    }
+  },
+  "best_model": "Random Forest",
+  "best_f1_score": 0.8,
+  "interpretation_method": "Permutation Importance Only ",
+  "timestamp": "2025-12-08T18:21:59.218988"
+}
