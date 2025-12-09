@@ -62,6 +62,7 @@ def load_hdfs_data_v1(data_folder="data/raw/hdfs_v1"):
     preprocessed_path = os.path.join(data_folder, "preprocessed")
     loaded_data = {}
     
+    
     # Check if directories exist
     if not os.path.exists(data_folder):
         print(f" ERROR: Folder not found: {data_folder}")
